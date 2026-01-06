@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\polly\\source\\repos\\VendingAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|c:\\users\\polly\\source\\repos\\vendingapi\\vendingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|solutionrelative:vendingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|c:\\users\\polly\\source\\repos\\vendingapi\\vendingapi\\services\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|solutionrelative:vendingapi\\services\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|c:\\users\\polly\\source\\repos\\vendingapi\\vendingapi\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|solutionrelative:vendingapi\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|c:\\users\\polly\\source\\repos\\vendingapi\\vendingapi\\services\\authsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|solutionrelative:vendingapi\\services\\authsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|c:\\users\\polly\\source\\repos\\vendingapi\\vendingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|solutionrelative:vendingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|c:\\users\\polly\\source\\repos\\vendingapi\\vendingapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|solutionrelative:vendingapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|c:\\users\\polly\\source\\repos\\vendingapi\\vendingapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|solutionrelative:vendingapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|c:\\users\\polly\\source\\repos\\vendingapi\\vendingapi\\models\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|solutionrelative:vendingapi\\models\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|c:\\users\\polly\\source\\repos\\vendingapi\\vendingapi\\vendingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|solutionrelative:vendingapi\\vendingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|c:\\users\\polly\\source\\repos\\vendingapi\\vendingapi\\models\\\u043B\u043E\u0433\u0438\u043D\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|solutionrelative:vendingapi\\models\\\u043B\u043E\u0433\u0438\u043D\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|c:\\users\\polly\\source\\repos\\vendingapi\\vendingapi\\models\\\u0437\u0430\u043F\u0440\u043E\u0441\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A62B367-8473-CACF-36FB-E2141D0FF59A}|VendingAPI\\VendingAPI.csproj|solutionrelative:vendingapi\\models\\\u0437\u0430\u043F\u0440\u043E\u0441\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Services\\UserRepository.cs",
+              "RelativeDocumentMoniker": "VendingAPI\\Services\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Services\\UserRepository.cs",
+              "RelativeToolTip": "VendingAPI\\Services\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:25:48.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "VendingAPI\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Services\\UserService.cs",
+              "RelativeToolTip": "VendingAPI\\Services\\UserService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:24:43.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthSettings.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Services\\AuthSettings.cs",
+              "RelativeDocumentMoniker": "VendingAPI\\Services\\AuthSettings.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Services\\AuthSettings.cs",
+              "RelativeToolTip": "VendingAPI\\Services\\AuthSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T18:12:22.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "VendingAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\appsettings.json",
+              "RelativeToolTip": "VendingAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-06T17:10:55.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "VendingAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "VendingAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:17:27.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VendingAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\VendingAPI.csproj",
+              "RelativeDocumentMoniker": "VendingAPI\\VendingAPI.csproj",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\VendingAPI.csproj",
+              "RelativeToolTip": "VendingAPI\\VendingAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T17:09:10.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "\u041B\u043E\u0433\u0438\u043D\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Models\\\u041B\u043E\u0433\u0438\u043D\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "RelativeDocumentMoniker": "VendingAPI\\Models\\\u041B\u043E\u0433\u0438\u043D\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Models\\\u041B\u043E\u0433\u0438\u043D\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "RelativeToolTip": "VendingAPI\\Models\\\u041B\u043E\u0433\u0438\u043D\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:21:33.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "\u0417\u0430\u043F\u0440\u043E\u0441\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Models\\\u0417\u0430\u043F\u0440\u043E\u0441\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F.cs",
+              "RelativeDocumentMoniker": "VendingAPI\\Models\\\u0417\u0430\u043F\u0440\u043E\u0441\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Models\\\u0417\u0430\u043F\u0440\u043E\u0441\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F.cs",
+              "RelativeToolTip": "VendingAPI\\Models\\\u0417\u0430\u043F\u0440\u043E\u0441\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:21:20.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Program.cs",
+              "RelativeDocumentMoniker": "VendingAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Program.cs",
+              "RelativeToolTip": "VendingAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:10:53.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Models\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "RelativeDocumentMoniker": "VendingAPI\\Models\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Models\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "RelativeToolTip": "VendingAPI\\Models\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:21:52.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "VendingAPI\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\VendingAPI\\VendingAPI\\Services\\JwtService.cs",
+              "RelativeToolTip": "VendingAPI\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T18:12:03.93Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
