@@ -1,0 +1,51 @@
+﻿@page "/login"
+@inject NavigationManager Nav
+@inject VendingMachinesContext DbContext
+@using Microsoft.AspNetCore.Authentication
+@using System.Security.Claims
+@using BlazorVending.Models
+@using Microsoft.EntityFrameworkCore;
+@using Blazored.LocalStorage
+@inject ILocalStorageService LocalStorage
+@rendermode InteractiveServer
+
+<h3>Plain-text login demo</h3>
+
+<EditForm Model="@dto" OnValidSubmit="Check" FormName="LoginForm">
+    <div class="mb-2">
+        <label>Электронная почта</label>
+        <InputText @bind-Value="dto.ЭлектроннаяПочта" class="form-control" />
+    </div>
+    <div class="mb-2">
+        <label>Пароль</label>
+        <InputText @bind-Value="dto.Пароль" type="password" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Войти</button>
+    @if (!string.IsNullOrEmpty(error))
+    {
+        <div class="alert alert-danger mt-2">@error</div>
+    }
+</EditForm>
+
+    @code {
+    ЛогинДТО dto = new();
+    string? error;
+
+    async Task Check()
+    {
+        var user = await DbContext.Пользовательs
+                           .FirstOrDefaultAsync(u => u.ЭлектроннаяПочта == dto.ЭлектроннаяПочта &&
+                                                     u.Пароль == dto.Пароль);
+        Console.WriteLine($"введено: '{dto.ЭлектроннаяПочта}' / '{dto.Пароль}'");
+        Console.WriteLine($"в базе:  '{user?.ЭлектроннаяПочта}' / '{user?.Пароль}'");
+
+        if (user is null)
+        {
+            error = "Неверная почта или пароль";
+            return;
+        }
+        await LocalStorage.SetItemAsync("currentUser", user);
+        Nav.NavigateTo("/machines", true);
+    }
+
+}

@@ -1,0 +1,13 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace BlazorVending.Models;
+
+public partial class Статус
+{
+    public int Код { get; set; }
+
+    public string Название { get; set; } = null!;
+
+    public virtual ICollection<ВендинговыйАппарат> ВендинговыйАппаратs { get; set; } = new List<ВендинговыйАппарат>();
+}

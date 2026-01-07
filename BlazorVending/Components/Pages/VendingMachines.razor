@@ -1,0 +1,51 @@
+﻿@page "/machines"
+@inject NavigationManager Nav
+@inject VendingMachinesContext DbContext
+@using BlazorVending.Models
+@using Microsoft.EntityFrameworkCore
+
+<PageTitle>Торговые автоматы</PageTitle>
+
+<h3>Добро пожаловать</h3>
+
+@if (machines == null)
+{
+    <p><em>Загрузка...</em></p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Модель</th>
+                <th>Серийный номер</th>
+                <th>Адрес</th>
+                <th>Дата начала эксплуатации</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var m in machines)
+            {
+                <tr>
+                    <td>@m.Код</td>
+                    <td>@m.Модель</td>
+                    <td>@m.СерийныйНомер</td>
+                    <td>@m.Местоположение</td>
+                    <td>@m.ДатаНачалаЭксплуатации?.ToString("d")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<ВендинговыйАппарат>? machines;
+
+    protected override async Task OnInitializedAsync()
+    {
+        machines = await DbContext.ВендинговыйАппаратs
+                .Include(m => m.КодСтатусNavigation)
+                .ToListAsync();
+    }
+}
