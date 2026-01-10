@@ -1,0 +1,78 @@
+﻿<Window x:Class="VendingWpfV33.Windows.AddEdit"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:VendingWpfV33.Windows"
+        mc:Ignorable="d"
+        Title="AddEdit" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="0.5*"></RowDefinition>
+            <RowDefinition Height="0.5*"></RowDefinition>
+            <RowDefinition Height="0.5*"></RowDefinition>
+            <RowDefinition Height="0.3*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="0.5*"></ColumnDefinition>
+            <ColumnDefinition Width="0.5*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Row="0" Grid.Column="0" Orientation="Vertical" Margin="5, 0, 5, 0">
+            <Label Content="Местоположение:"></Label>
+            <TextBox x:Name="Location_txt"></TextBox>
+
+            <Label Content="Модель:"></Label>
+            <TextBox x:Name="Model_txt"></TextBox>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Grid.Column="0" Orientation="Vertical" Margin="5, 0, 5, 0">
+            <Label Content="Доход:"></Label>
+            <TextBox x:Name="Finance_txt"></TextBox>
+
+            <Label Content="Серийный номер:"></Label>
+            <TextBox x:Name="SerialNumber_txt"></TextBox>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Grid.Column="0" Orientation="Vertical" Margin="5, 0, 5, 0">
+            <Label Content="Инвентарный номер:"></Label>
+            <TextBox x:Name="StockNumber_txt"></TextBox>
+
+            <Label Content="Изготовитель ТА:"></Label>
+            <ComboBox x:Name="ProducerBox" DisplayMemberPath="Название" SelectedValuePath="Код"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3">
+            <Label Content="Дата изготовления:"></Label>
+            <DatePicker x:Name="ProducedDate"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="0" Grid.Column="1" Orientation="Vertical" Margin="5, 0, 5, 0">
+            <Label Content="Статус ТА:"></Label>
+            <ComboBox x:Name="StatusBox" DisplayMemberPath="Название" SelectedValuePath="Код"/>
+
+            <Label Content="Тип ТА:"></Label>
+            <ComboBox x:Name="TypeBox" DisplayMemberPath="Название" SelectedValuePath="Код"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Vertical" Margin="5, 0, 5, 0">
+            <Label Content="Код календаря:"></Label>
+            <ComboBox x:Name="CalendarBox" DisplayMemberPath="Код" SelectedValuePath="Код"/>
+
+            <Label Content="Ресурс ТА:"></Label>
+            <ComboBox x:Name="ResourceBox" DisplayMemberPath="Часы" SelectedValuePath="Код"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Grid.Column="1" Orientation="Vertical" Margin="5, 0, 5, 0">
+            <Label Content="Страна производства:"></Label>
+            <ComboBox x:Name="CountryBox" DisplayMemberPath="Название" SelectedValuePath="Код"/> 
+            <Label Content="Дата начала эксплуатации:"></Label>
+            <DatePicker x:Name="ExplDate"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3" Grid.Column="1" Orientation="Horizontal" Margin="144,36,5,5">
+            <Button x:Name="btn_save" Content="Сохранить" Width="120" Click="btn_save_Click"></Button>
+            <Button Content="Отмена" Width="120" Margin="10, 0, 0, 0" Click="Button_Click"></Button>
+        </StackPanel>
+    </Grid>
+</Window>
