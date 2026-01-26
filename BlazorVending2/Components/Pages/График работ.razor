@@ -1,0 +1,52 @@
+﻿@page "/work_schedule"
+@using Microsoft.EntityFrameworkCore
+@using BlazorVending2.Models
+@inject VendingMachines4Context Db
+
+<h3>График_работ</h3>
+
+@if (employees == null)
+{
+    <p><em>Загрузка...</em></p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Фамилия</th>
+                <th>Имя</th>
+                <th>Отчество</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var m in employees)
+            {
+                <tr>
+                    <th>@m.Код</th>
+                    <th>@m.Фамилия</th>
+                    <th>@m.Имя</th>
+                    <th>@m.Отчество</th>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<Сотрудник>? employees;
+
+    protected override async Task OnInitializedAsync()
+    {
+        employees = await Db.Сотрудникs
+            .Select(m => new Сотрудник // Используйте ваш класс
+            {
+                Код = m.Код,
+                Фамилия = m.Фамилия,
+                Имя = m.Имя,
+                Отчество = m.Отчество
+            })
+            .ToListAsync(); // Добавьте это
+    }
+}

@@ -1,0 +1,55 @@
+﻿@page "/TA"
+@using Microsoft.EntityFrameworkCore
+@using BlazorVending2.Models
+@inject VendingMachines4Context Db
+
+<PageTitle>Торговые автоматы</PageTitle>
+
+<h3>ТА</h3>
+<p>тут будет таблица с ТА</p>
+
+@if (machines == null)
+{
+    <p><em>Загрузка</em></p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Адресс</th>
+                <th>Модель</th>
+                <th>Дата начала эксплуатации</th>
+                <th>Серийный номер</th>
+                <th>Компания</th>
+                <th>Статус</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach(var m in machines){
+                <tr>
+                    <th>@m.Код</th>
+                    <th>@m.Местоположение</th>
+                    <th>@m.Модель</th>
+                    <th>@m.ДатаНачалаЭксплуатации</th>
+                    <th>@m.СерийныйНомер</th>
+                    <th>@m.КодИзготовитель</th>
+                    <th>@m.КодСтатус</th>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<ВендинговыйАппарат>? machines;
+
+    protected override async Task OnInitializedAsync()
+    {
+        machines = await Db.ВендинговыйАппаратs
+                .Include(m => m.КодСтатусNavigation)
+                .Include(c => c.КодИзготовительNavigation)
+                .ToListAsync();
+    }
+}

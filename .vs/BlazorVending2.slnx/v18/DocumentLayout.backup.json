@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\components\\pages\\employee.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\components\\pages\\employee.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\models\\\u0441\u043C\u0435\u043D\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\models\\\u0441\u043C\u0435\u043D\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\components\\pages\\\u0433\u0440\u0430\u0444\u0438\u043A \u0440\u0430\u0431\u043E\u0442.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\components\\pages\\\u0433\u0440\u0430\u0444\u0438\u043A \u0440\u0430\u0431\u043E\u0442.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\models\\\u0433\u0440\u0430\u0444\u0438\u043A\u0440\u0430\u0431\u043E\u0442.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\models\\\u0433\u0440\u0430\u0444\u0438\u043A\u0440\u0430\u0431\u043E\u0442.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\models\\\u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\models\\\u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\models\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\models\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\components\\pages\\\u0442\u0430.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\components\\pages\\\u0442\u0430.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\models\\vendingmachines4context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\models\\vendingmachines4context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\models\\\u0432\u0435\u043D\u0434\u0438\u043D\u0433\u043E\u0432\u044B\u0439\u0430\u043F\u043F\u0430\u0440\u0430\u0442.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\models\\\u0432\u0435\u043D\u0434\u0438\u043D\u0433\u043E\u0432\u044B\u0439\u0430\u043F\u043F\u0430\u0440\u0430\u0442.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\models\\\u0441\u0442\u0430\u0442\u0443\u0441.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\models\\\u0441\u0442\u0430\u0442\u0443\u0441.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|c:\\users\\polly\\source\\repos\\blazorvending2\\blazorvending2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AF6D271-E4DA-5514-C6F8-D9525AE57CF0}|BlazorVending2\\BlazorVending2.csproj|solutionrelative:blazorvending2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.razor",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\Employee.razor",
+              "RelativeDocumentMoniker": "BlazorVending2\\Components\\Pages\\Employee.razor",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\Employee.razor*",
+              "RelativeToolTip": "BlazorVending2\\Components\\Pages\\Employee.razor*",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwCMAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-26T15:31:04.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "\u0413\u0440\u0430\u0444\u0438\u043A\u0420\u0430\u0431\u043E\u0442.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u0413\u0440\u0430\u0444\u0438\u043A\u0420\u0430\u0431\u043E\u0442.cs",
+              "RelativeDocumentMoniker": "BlazorVending2\\Models\\\u0413\u0440\u0430\u0444\u0438\u043A\u0420\u0430\u0431\u043E\u0442.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u0413\u0440\u0430\u0444\u0438\u043A\u0420\u0430\u0431\u043E\u0442.cs",
+              "RelativeToolTip": "BlazorVending2\\Models\\\u0413\u0440\u0430\u0444\u0438\u043A\u0420\u0430\u0431\u043E\u0442.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:21:31.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "BlazorVending2\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "BlazorVending2\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T14:19:40.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "RelativeDocumentMoniker": "BlazorVending2\\Models\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "RelativeToolTip": "BlazorVending2\\Models\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T15:41:55.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u0421\u043C\u0435\u043D\u0430.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u0421\u043C\u0435\u043D\u0430.cs",
+              "RelativeDocumentMoniker": "BlazorVending2\\Models\\\u0421\u043C\u0435\u043D\u0430.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u0421\u043C\u0435\u043D\u0430.cs",
+              "RelativeToolTip": "BlazorVending2\\Models\\\u0421\u043C\u0435\u043D\u0430.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:16:14.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "\u0413\u0440\u0430\u0444\u0438\u043A \u0440\u0430\u0431\u043E\u0442.razor",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\\u0413\u0440\u0430\u0444\u0438\u043A \u0440\u0430\u0431\u043E\u0442.razor",
+              "RelativeDocumentMoniker": "BlazorVending2\\Components\\Pages\\\u0413\u0440\u0430\u0444\u0438\u043A \u0440\u0430\u0431\u043E\u0442.razor",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\\u0413\u0440\u0430\u0444\u0438\u043A \u0440\u0430\u0431\u043E\u0442.razor",
+              "RelativeToolTip": "BlazorVending2\\Components\\Pages\\\u0413\u0440\u0430\u0444\u0438\u043A \u0440\u0430\u0431\u043E\u0442.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-26T11:02:50.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "\u0421\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u0421\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs",
+              "RelativeDocumentMoniker": "BlazorVending2\\Models\\\u0421\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u0421\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs",
+              "RelativeToolTip": "BlazorVending2\\Models\\\u0421\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:13:27.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "\u0422\u0410.razor",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\\u0422\u0410.razor",
+              "RelativeDocumentMoniker": "BlazorVending2\\Components\\Pages\\\u0422\u0410.razor",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\\u0422\u0410.razor",
+              "RelativeToolTip": "BlazorVending2\\Components\\Pages\\\u0422\u0410.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T14:20:22.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VendingMachines4Context.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\VendingMachines4Context.cs",
+              "RelativeDocumentMoniker": "BlazorVending2\\Models\\VendingMachines4Context.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\VendingMachines4Context.cs",
+              "RelativeToolTip": "BlazorVending2\\Models\\VendingMachines4Context.cs",
+              "ViewState": "AgIAACEBAAAAAAAAAAAAAD4BAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:14:01.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "BlazorVending2\\Components\\Pages\\Weather.razor",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\Weather.razor",
+              "RelativeToolTip": "BlazorVending2\\Components\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T14:19:55.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "\u0412\u0435\u043D\u0434\u0438\u043D\u0433\u043E\u0432\u044B\u0439\u0410\u043F\u043F\u0430\u0440\u0430\u0442.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u0412\u0435\u043D\u0434\u0438\u043D\u0433\u043E\u0432\u044B\u0439\u0410\u043F\u043F\u0430\u0440\u0430\u0442.cs",
+              "RelativeDocumentMoniker": "BlazorVending2\\Models\\\u0412\u0435\u043D\u0434\u0438\u043D\u0433\u043E\u0432\u044B\u0439\u0410\u043F\u043F\u0430\u0440\u0430\u0442.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u0412\u0435\u043D\u0434\u0438\u043D\u0433\u043E\u0432\u044B\u0439\u0410\u043F\u043F\u0430\u0440\u0430\u0442.cs",
+              "RelativeToolTip": "BlazorVending2\\Models\\\u0412\u0435\u043D\u0434\u0438\u043D\u0433\u043E\u0432\u044B\u0439\u0410\u043F\u043F\u0430\u0440\u0430\u0442.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAC0AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:17:11.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\appsettings.json",
+              "RelativeDocumentMoniker": "BlazorVending2\\appsettings.json",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\appsettings.json",
+              "RelativeToolTip": "BlazorVending2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-26T11:23:18.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "\u0421\u0442\u0430\u0442\u0443\u0441.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u0421\u0442\u0430\u0442\u0443\u0441.cs",
+              "RelativeDocumentMoniker": "BlazorVending2\\Models\\\u0421\u0442\u0430\u0442\u0443\u0441.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Models\\\u0421\u0442\u0430\u0442\u0443\u0441.cs",
+              "RelativeToolTip": "BlazorVending2\\Models\\\u0421\u0442\u0430\u0442\u0443\u0441.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:16:24.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "BlazorVending2\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "BlazorVending2\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T14:19:57.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "BlazorVending2\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "BlazorVending2\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T14:19:34.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "BlazorVending2\\Components\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Components\\Pages\\Counter.razor",
+              "RelativeToolTip": "BlazorVending2\\Components\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T14:19:29.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Program.cs",
+              "RelativeDocumentMoniker": "BlazorVending2\\Program.cs",
+              "ToolTip": "C:\\Users\\polly\\source\\repos\\BlazorVending2\\BlazorVending2\\Program.cs",
+              "RelativeToolTip": "BlazorVending2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T14:15:23.323Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+﻿@page "/employee/{employeeId:int}"
+@using Microsoft.EntityFrameworkCore
+@using BlazorVending2.Models
+@inject VendingMachines4Context Db
+
+<h3>График работы сотрудника</h3>
+
+@if (schedule == null)
+{
+    <p><em>Загрузка...</em></p>
+}
+else if (!schedule.Any())
+{
+    <div class="alert alert-info">
+        Нет запланированных смен
+    </div>
+}
+else
+{
+    <table class="table table-bordered table-striped">
+        <thead class="table-primary">
+            <tr>
+                <th>Дата</th>
+                <th>День недели</th>
+                <th>Время начала</th>
+                <th>Время окончания</th>
+                <th>Продолжительность</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in schedule)
+            {
+                if (item.КодСменаNavigation != null && item.КодСменаNavigation.Дата.HasValue)
+                {
+                    var date = item.КодСменаNavigation.Дата.Value;
+                    var dateTime = new DateTime(date.Year, date.Month, date.Day);
+                    var duration = item.КодСменаNavigation.Оканчание - item.КодСменаNavigation.Начало;
+
+                    <tr>
+                        <td>@date.ToString("dd.MM.yyyy")</td>
+                        <td>@dateTime.ToString("dddd", new System.Globalization.CultureInfo("ru-RU"))</td>
+                        <td>@item.КодСменаNavigation.Начало.ToString(@"HH\:mm")</td> <!-- ИСПРАВЛЕНО -->
+                        <td>@item.КодСменаNavigation.Оканчание.ToString(@"HH\:mm")</td> <!-- ИСПРАВЛЕНО -->
+                        <td>@duration.ToString(@"hh\:mm") ч.</td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+
+    <div class="text-muted small">
+        Всего смен: @schedule.Count
+    </div>
+}
+
+@code {
+    [Parameter]
+    public int EmployeeId { get; set; }
+
+    private List<ГрафикРабот>? schedule;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        await LoadSchedule();
+    }
+
+    private async Task LoadSchedule()
+    {
+        // Берем ближайшие 30 дней
+        var today = DateOnly.FromDateTime(DateTime.Today);
+        var future = today.AddDays(30);
+
+        schedule = await Db.ГрафикРаботs
+            .Where(g => g.КодСотрудник == EmployeeId)
+            .Include(g => g.КодСменаNavigation)
+            .Where(g => g.КодСменаNavigation != null &&
+                       g.КодСменаNavigation.Дата.HasValue &&
+                       g.КодСменаNavigation.Дата.Value >= today &&
+                       g.КодСменаNavigation.Дата.Value <= future)
+            .OrderBy(g => g.КодСменаNavigation!.Дата)
+            .ToListAsync();
+    }
+}
