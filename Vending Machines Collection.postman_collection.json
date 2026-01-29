@@ -1,0 +1,203 @@
+{
+	"info": {
+		"_postman_id": "6430da35-5a3d-4ee1-857d-46810b866d27",
+		"name": "Vending Machines Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "51279430",
+		"_collection_link": "https://p0llemon-8763431.postman.co/workspace/polly's-Workspace~64df0829-1ccc-44b8-8dd7-56fd7018c6bc/collection/51279430-6430da35-5a3d-4ee1-857d-46810b866d27?action=share&source=collection_link&creator=51279430"
+	},
+	"item": [
+		{
+			"name": "machines requests",
+			"item": [
+				{
+					"name": "Get all machines",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									""
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function(){\r",
+									"    pm.response.to.have.status(200);\r",
+									"});\r",
+									"\r",
+									"pm.test(\"Response is an array\", function(){\r",
+									"    pm.expect(pm.response.json()).to.be.an('array');\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}get-machines",
+							"host": [
+								"{{url}}get-machines"
+							]
+						},
+						"description": "# \\# Вывод всех торговых автоматов в системе.\n\nЭтот эндпоинт предназначен для вывода всего списка торговых автоматов.\n\n## \\## Возвращаемый результат\n\nЭндпоинт возвращает статус **200 OK** с массивом торговых автоматов.\n\n{{url}}get-machines\n\n## \\## Метод\n\nДля использования запроса используется метод **GET**\n\n### \\### Пример успешного результата\n\n```\njson\n{\n        \"код\": 170001,\n        \"модель\": \"А316\",\n        \"местоположение\": \"Офис на Чайковского\",\n        \"доход\": 35277,\n        \"серийныйНомер\": 12345678,\n        \"кодИзготовитель\": 1,\n        \"кодСтатусNavigation\": {\n            \"код\": 1,\n            \"название\": \"Работает\",\n            \"вендинговыйАппаратs\": []\n        },\n        \"кодИзготовительNavigation\": {\n            \"код\": 1,\n            \"название\": \"АвтоматыПРО\",\n            \"вендинговыйАппаратs\": []\n        }\n    }\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "Add machine",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/machines",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"machines"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update machines",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"Местоположение\": \"г. Москва, ул. Ленина, д. 10, ТЦ \\\"СемьЯ\\\"\",\r\n    \"Модель\": \"Snacky 5000\",\r\n    \"Доход\": 125000.5,\r\n    \"СерийныйНомер\": \"2349873244\",\r\n    \"ИнвентарныйНомер\": \"3245390587923\",\r\n    \"ДатаИзготовления\": \"2022-04-15\",\r\n    \"ДатаНачалаЭксплуатации\": \"2022-08-01\",\r\n    \"КодИзготовитель\": 1,\r\n    \"КодКалендарь\": 2,\r\n    \"КодРесурс\": 1,\r\n    \"КодСтатус\": 1,\r\n    \"КодТипАппарата\": 3,\r\n    \"КодСтранаПроизводства\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/machines/170023",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"machines",
+								"170023"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete machine",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}{{Machine_ID}}",
+							"host": [
+								"{{url}}{{Machine_ID}}"
+							],
+							"query": [
+								{
+									"key": "{{Machine_ID}}",
+									"value": "170031",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "producer requests",
+			"item": [
+				{
+					"name": "Get producers",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Generate requests",
+			"item": [
+				{
+					"name": "Generate money",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{url}}Generate-money",
+							"host": [
+								"{{url}}Generate-money"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "",
+			"type": "default"
+		}
+	]
+}
